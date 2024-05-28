@@ -28,5 +28,6 @@
         "list": "cpp",
         "regex": "cpp"
     },
-    "C_Cpp.errorSquiggles": "Disabled"
+    "C_Cpp.errorSquiggles": "Disabled",
+    "cmake.sourceDirectory": "/Users/nikolaminoski/Projects/3DPrinter/MKS-TinyBee/firmware/mks tinybee marlin/.pio/libdeps/mks_tinybee/AsyncTCP"
 }

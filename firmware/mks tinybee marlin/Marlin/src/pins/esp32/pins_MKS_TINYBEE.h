@@ -142,14 +142,14 @@
  *                EXP1                                               EXP2
  */
 
-#define EXP1_03_PIN                         17
-#define EXP1_04_PIN                         15
-#define EXP1_05_PIN                         16
-#define EXP1_06_PIN                         0
-#define EXP1_07_PIN                         4
-#define EXP1_08_PIN                         21
-#define EXP1_09_PIN                         13
-#define EXP1_10_PIN                         149
+#define EXP1_01_PIN                          149
+#define EXP1_02_PIN                           13
+#define EXP1_03_PIN                           21
+#define EXP1_04_PIN                            4
+#define EXP1_05_PIN                            0
+#define EXP1_06_PIN                           16
+#define EXP1_07_PIN                           15
+#define EXP1_08_PIN                           17
 
 #define EXP2_03_PIN                         -1    // RESET
 #define EXP2_04_PIN                         34
@@ -162,12 +162,12 @@
 
 #if HAS_WIRED_LCD
 
-  #define BEEPER_PIN                          149
-  #define BTN_ENC                             13
-  #define LCD_PINS_ENABLE                     21
-  #define LCD_PINS_RS                         4
-  #define BTN_EN1                             14
-  #define BTN_EN2                             12
+  #define BEEPER_PIN                 -1
+  #define LCD_PINS_ENABLE            EXP1_05_PIN
+  #define LCD_PINS_RS                EXP1_04_PIN
+  #define BTN_ENC                    EXP1_02_PIN
+  #define BTN_EN1                    EXP1_08_PIN
+  #define BTN_EN2                    EXP1_06_PIN
   #define LCD_BACKLIGHT_PIN                   -1
 
   // MKS MINI12864 and MKS LCD12864B; If using MKS LCD12864A (Need to remove RPK2 resistor)
@@ -196,7 +196,7 @@
     #endif
   #else // !MKS_MINI_12864
 
-    #define LCD_PINS_D4                     0
+    #define LCD_PINS_D4                     EXP1_03_PIN
     #if ENABLED(REPRAP_DISCOUNT_SMART_CONTROLLER)
       #define LCD_PINS_D5                   16
       #define LCD_PINS_D6                   15
